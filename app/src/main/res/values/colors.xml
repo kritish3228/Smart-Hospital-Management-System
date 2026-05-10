@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors - matching design blue #1A47E5 -->
+    <color name="primary">#1A47E5</color>
+    <color name="primary_dark">#1238C4</color>
+    <color name="primary_light">#4D72FF</color>
+    <color name="primary_surface">#EEF2FF</color>
+
+    <!-- Accent -->
+    <color name="accent">#0EA5E9</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#EF4444</color>
+    <color name="priority_high_bg">#FEE2E2</color>
+    <color name="priority_medium">#F59E0B</color>
+    <color name="priority_medium_bg">#FEF3C7</color>
+    <color name="priority_low">#22C55E</color>
+    <color name="priority_low_bg">#DCFCE7</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_confirmed">#22C55E</color>
+    <color name="status_completed">#6B7280</color>
+    <color name="status_cancelled">#EF4444</color>
+    <color name="teal_700">#00796B</color>
+
+    <!-- Neutral / UI -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F3F4F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Emergency / SOS -->
+    <color name="emergency_red">#DC2626</color>
+    <color name="emergency_red_dark">#B91C1C</color>
+    <color name="emergency_surface">#FEE2E2</color>
+
+    <!-- Shift Card Backgrounds -->
+    <color name="shift_active_bg">#EEF2FF</color>
+    <color name="shift_inactive_bg">#F9FAFB</color>
+    <color name="shift_border">#1A47E5</color>
+
+    <!-- Drawer / Nav -->
+    <color name="nav_header_bg">#1A47E5</color>
+    <color name="nav_item_selected">#EEF2FF</color>
+    <color name="nav_item_text">#374151</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    <color name="black_overlay">#80000000</color>
+</resources>

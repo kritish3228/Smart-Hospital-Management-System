@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "users":              { ".read": "auth != null", ".write": "auth != null" },
+    "patients":           { ".read": "auth != null", ".write": "auth != null" },
+    "doctors":            { ".read": "auth != null", ".write": "auth != null" },
+    "admins":             { ".read": "auth != null", ".write": "auth != null" },
+    "pharmacies":         { ".read": "auth != null", ".write": "auth != null" },
+    "appointments":       { ".read": "auth != null", ".write": "auth != null" },
+    "prescriptions":      { ".read": "auth != null", ".write": "auth != null" },
+    "medicines":          { ".read": "auth != null", ".write": "auth != null" },
+    "orders":             { ".read": "auth != null", ".write": "auth != null" },
+    "shifts":             { ".read": "auth != null", ".write": "auth != null" },
+    "notifications":      { ".read": "auth != null", ".write": "auth != null" },
+    "emergency_alerts":   { ".read": "auth != null", ".write": "auth != null" },
+    "rooms":              { ".read": "auth != null", ".write": "auth != null" },
+    "leave_requests":     { ".read": "auth != null", ".write": "auth != null" },
+    "transfer_requests":  { ".read": "auth != null", ".write": "auth != null" }
+  }
+}

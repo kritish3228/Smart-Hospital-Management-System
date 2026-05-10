@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/primary" app:titleTextColor="@color/white" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <!-- Identity Card -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+                app:cardCornerRadius="12dp" app:cardElevation="3dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center_vertical" android:orientation="horizontal" android:padding="16dp">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp"
+                        android:background="@drawable/bg_avatar_circle" android:gravity="center">
+                        <TextView android:id="@+id/tvInitials" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="P"
+                            android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/tvPatientName" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                            android:textSize="17sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/tvPatientId" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                        <TextView android:id="@+id/tvPhone"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+                        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:layout_marginTop="2dp">
+                            <TextView android:id="@+id/tvDob" android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="  |  " android:textColor="@color/text_hint" android:textSize="12sp" />
+                            <TextView android:id="@+id/tvGender" android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:gravity="center">
+                        <TextView android:id="@+id/tvPriority" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp" android:text="LOW"
+                            android:textSize="11sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/tvBloodGroup" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:textColor="@color/primary"
+                            android:textSize="13sp" android:textStyle="bold" android:layout_marginTop="4dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Medical History -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+                app:cardCornerRadius="12dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Medical History" android:textColor="@color/text_primary"
+                        android:textSize="15sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Allergies:" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvAllergies" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                        android:textSize="14sp" android:layout_marginBottom="6dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Chronic Conditions:" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvChronicConditions" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                        android:textSize="14sp" android:layout_marginBottom="6dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Current Medications:" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvCurrentMedications" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Admission Card -->
+            <androidx.cardview.widget.CardView android:id="@+id/admissionCard"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" android:visibility="gone"
+                app:cardBackgroundColor="@color/primary_surface"
+                app:cardCornerRadius="12dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🏥 Currently Admitted"
+                        android:textColor="@color/primary" android:textSize="15sp" android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+                    <TextView android:id="@+id/tvRoom" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tvBed" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="14sp" />
+                    <TextView android:id="@+id/tvDiagnosis" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="13sp"
+                        android:layout_marginTop="4dp" />
+                    <TextView android:id="@+id/tvTreatmentPlan" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tvDischarge" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Action Buttons -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="16dp">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnAdmitPatient"
+                    android:layout_width="0dp" android:layout_height="40dp"
+                    android:layout_weight="1" android:layout_marginEnd="6dp"
+                    android:text="Admit" app:backgroundTint="@color/primary" app:cornerRadius="8dp" android:textSize="12sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnDischarge"
+                    android:layout_width="0dp" android:layout_height="40dp"
+                    android:layout_weight="1" android:layout_marginStart="6dp" android:layout_marginEnd="6dp"
+                    android:text="Discharge" app:backgroundTint="@color/background"
+                    android:textColor="@color/priority_high"
+                    app:strokeColor="@color/priority_high" app:strokeWidth="1dp"
+                    app:cornerRadius="8dp" android:textSize="12sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnUpdateDetails"
+                    android:layout_width="0dp" android:layout_height="40dp"
+                    android:layout_weight="1" android:layout_marginStart="6dp"
+                    android:text="Update" app:backgroundTint="@color/background"
+                    android:textColor="@color/primary"
+                    app:strokeColor="@color/primary" app:strokeWidth="1dp"
+                    app:cornerRadius="8dp" android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Appointments history -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="APPOINTMENT HISTORY" android:textColor="@color/text_secondary"
+                android:textSize="12sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginBottom="8dp" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvAppointments"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Modal Header -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/primary" android:gravity="center_vertical"
+        android:orientation="horizontal" android:padding="16dp">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp"
+            android:src="@drawable/ic_calendar" app:tint="@color/white" android:layout_marginEnd="8dp" />
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Schedule Calendar"
+            android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+        <ImageView android:id="@+id/btnClose"
+            android:layout_width="28dp" android:layout_height="28dp"
+            android:src="@drawable/ic_arrow_right" app:tint="@color/white"
+            android:padding="2dp" android:clickable="true" android:focusable="true"
+            android:foreground="?attr/selectableItemBackground" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Calendar view -->
+            <CalendarView android:id="@+id/calendarView"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:dateTextAppearance="@style/TextAppearance.SmartHospital.Body2"
+                android:firstDayOfWeek="1" />
+
+            <!-- Schedule section -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Schedule" android:textColor="@color/text_primary"
+                    android:textSize="18sp" android:textStyle="bold" />
+
+                <TextView android:id="@+id/tvScheduleDate"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:layout_marginBottom="12dp"
+                    android:textColor="@color/text_secondary" android:textSize="13sp" />
+
+                <ProgressBar android:id="@+id/progressBar"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="center" android:visibility="gone" />
+
+                <TextView android:id="@+id/tvNoShifts"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="No shifts for this date"
+                    android:textColor="@color/text_secondary" android:textSize="14sp"
+                    android:visibility="gone" android:layout_gravity="center"
+                    android:padding="20dp" />
+
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvShifts"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

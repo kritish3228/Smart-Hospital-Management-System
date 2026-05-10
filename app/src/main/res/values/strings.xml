@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HealthCare App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+
+    <!-- Roles -->
+    <string name="role_patient">Patient</string>
+    <string name="role_doctor">Doctor / Medical Staff</string>
+    <string name="role_admin">Administrator</string>
+    <string name="role_pharmacy">Pharmacy</string>
+
+    <!-- Dashboard -->
+    <string name="welcome">Welcome</string>
+    <string name="today_schedule">Today\'s Schedule</string>
+    <string name="your_shifts">YOUR SHIFTS</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="order_medicine">Order Medicine</string>
+    <string name="emergency_sos">Emergency SOS</string>
+    <string name="medical_records">Medical Records</string>
+    <string name="my_profile">My Profile</string>
+    <string name="total_patients">Total Patients</string>
+    <string name="completed">Completed</string>
+    <string name="pending">Pending</string>
+
+    <!-- Shifts -->
+    <string name="morning_shift">Morning Shift</string>
+    <string name="afternoon_shift">Afternoon Shift</string>
+    <string name="night_shift">Night Shift</string>
+    <string name="morning_time">6:00 AM - 2:00 PM</string>
+    <string name="afternoon_time">2:00 PM - 10:00 PM</string>
+    <string name="night_time">10:00 PM - 6:00 AM</string>
+
+    <!-- Priority -->
+    <string name="high">HIGH</string>
+    <string name="medium">MEDIUM</string>
+    <string name="low">LOW</string>
+
+    <!-- Appointment -->
+    <string name="select_doctor">Select Doctor</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time Slot</string>
+    <string name="reason_for_visit">Reason for Visit</string>
+    <string name="confirm_appointment">Confirm Appointment</string>
+
+    <!-- SOS -->
+    <string name="sos">SOS</string>
+    <string name="emergency_sos_title">Emergency SOS</string>
+    <string name="call_ambulance">Call Ambulance (112)</string>
+    <string name="call_hospital">Call Hospital</string>
+    <string name="share_location">Share My Location</string>
+    <string name="nearby_hospitals">Nearby Hospitals</string>
+
+    <!-- Profile -->
+    <string name="department">Department</string>
+    <string name="email_label">Email</string>
+    <string name="phone_label">Phone</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_desc">Manage your notification preferences</string>
+    <string name="privacy">Privacy</string>
+    <string name="privacy_desc">Control your privacy settings</string>
+    <string name="change_password">Change Password</string>
+    <string name="change_password_desc">Update your account password</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="sign_out_desc">Log out from your account</string>
+
+    <!-- Nav Drawer -->
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_appointments">Appointments</string>
+    <string name="nav_prescriptions">Prescriptions</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_logout">Logout</string>
+</resources>

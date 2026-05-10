@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@color/primary" app:titleTextColor="@color/white" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="100dp"
+            android:background="@drawable/bg_login_header" android:gravity="center"
+            android:layout_marginBottom="16dp" android:layout_marginTop="8dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Pharmacy Registration" android:textColor="@color/white"
+                android:textSize="18sp" android:textStyle="bold" />
+        </LinearLayout>
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:cardCornerRadius="16dp" app:cardElevation="3dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilPharmacyName"
+                    style="@style/Widget.SmartHospital.TextInputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Pharmacy Name *" android:layout_marginBottom="12dp"
+                    app:startIconDrawable="@drawable/ic_pharmacy">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPharmacyName"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textCapWords" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilAddress"
+                    style="@style/Widget.SmartHospital.TextInputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Pharmacy Address *" android:layout_marginBottom="12dp">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etAddress"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textMultiLine" android:lines="2" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilLicense"
+                    style="@style/Widget.SmartHospital.TextInputLayout"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Drug License Number *" android:layout_marginBottom="20dp">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etLicenseNumber"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textCapCharacters" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnSave"
+                    style="@style/Widget.SmartHospital.Button"
+                    android:layout_width="match_parent" android:layout_height="@dimen/button_height"
+                    android:text="Register Pharmacy" />
+                <ProgressBar android:id="@+id/progressBar"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="center" android:layout_marginTop="8dp" android:visibility="gone" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>

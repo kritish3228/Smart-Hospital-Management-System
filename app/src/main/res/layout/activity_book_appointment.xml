@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/primary" app:titleTextColor="@color/white" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="SELECT DOCTOR" android:textColor="@color/text_secondary"
+                android:textSize="12sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginBottom="8dp" />
+            <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_gravity="center" android:visibility="gone" />
+            <TextView android:id="@+id/tvNoDoctors" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="No doctors available"
+                android:textColor="@color/text_secondary" android:textSize="14sp" android:visibility="gone" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvDoctors"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+            <androidx.cardview.widget.CardView android:id="@+id/cardSelectedDoctor"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:layout_marginBottom="16dp"
+                android:visibility="gone" app:cardBackgroundColor="@color/primary_surface"
+                app:cardCornerRadius="12dp">
+                <TextView android:id="@+id/tvSelectedDoctor" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:padding="12dp"
+                    android:textColor="@color/primary" android:textSize="14sp" android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="SELECT DATE" android:textColor="@color/text_secondary"
+                android:textSize="12sp" android:textStyle="bold" android:letterSpacing="0.1"
+                android:layout_marginBottom="8dp" />
+            <CalendarView android:id="@+id/calendarView"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@color/white" android:layout_marginBottom="8dp" />
+            <TextView android:id="@+id/tvSelectedDate" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/primary"
+                android:textSize="14sp" android:layout_marginBottom="16dp" />
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.SmartHospital.TextInputLayout"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Select Time Slot" android:layout_marginBottom="12dp"
+                app:endIconMode="dropdown_menu">
+                <AutoCompleteTextView android:id="@+id/actvTimeSlot"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilReason"
+                style="@style/Widget.SmartHospital.TextInputLayout"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Reason for Visit" android:layout_marginBottom="16dp">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etReason"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="textMultiLine" android:lines="3" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnConfirmAppointment"
+                style="@style/Widget.SmartHospital.Button"
+                android:layout_width="match_parent" android:layout_height="@dimen/button_height"
+                android:text="Confirm Appointment" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

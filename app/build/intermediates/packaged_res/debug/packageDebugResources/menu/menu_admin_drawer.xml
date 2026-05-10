@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_approve_leave" android:icon="@drawable/ic_leave"
+            android:title="Leave &amp; Reschedule" />
+        <item android:id="@+id/nav_approve_transfer" android:icon="@drawable/ic_reschedule"
+            android:title="Approve Transfers" />
+        <item android:id="@+id/nav_manage_staff" android:icon="@drawable/ic_doctor"
+            android:title="Manage Staff" />
+    </group>
+    <item android:title="Account">
+        <menu>
+            <item android:id="@+id/nav_logout" android:icon="@drawable/ic_logout"
+                android:title="Sign Out" />
+        </menu>
+    </item>
+</menu>

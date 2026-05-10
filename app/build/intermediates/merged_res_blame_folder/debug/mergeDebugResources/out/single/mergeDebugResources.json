@@ -1,0 +1,378 @@
+[
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_dialog_admit_patient.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/dialog_admit_patient.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_reschedule.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_reschedule.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_medical_records.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_medical_records.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_medicine_inventory.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_medicine_inventory.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_shift_icon_inactive.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_shift_icon_inactive.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_medicine.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_medicine.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/menu_menu_doctor_drawer.xml.flat",
+        "source": "com.smarthospital.app-main-61:/menu/menu_doctor_drawer.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_email.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_role_icon_pharmacy.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_role_icon_pharmacy.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_nav_header_doctor.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/nav_header_doctor.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_logout.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_pharmacy_registration.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_pharmacy_registration.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_patient_task.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_patient_task.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_lock.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_face_camera.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_face_camera.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_calendar.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_clock.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_avatar_circle_white.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_avatar_circle_white.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_dialog_add_medicine.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/dialog_add_medicine.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_prescribe_medicine.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_prescribe_medicine.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_role_icon_doctor.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_role_icon_doctor.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_doctor_registration.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_doctor_registration.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_bed.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_bed.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_transfer_request.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_transfer_request.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_approved_staff.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_approved_staff.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_order.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_patient_detail.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_patient_detail.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_shift_card_active.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_shift_card_active.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_doctor.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_doctor.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.smarthospital.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_clock_small.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_clock_small.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/menu_menu_patient_drawer.xml.flat",
+        "source": "com.smarthospital.app-main-61:/menu/menu_patient_drawer.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_order_medicine.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_order_medicine.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_view_orders.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_view_orders.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_approve_leave.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_approve_leave.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_priority_chip.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_priority_chip.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_leave_request.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_leave_request.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_role_icon_admin.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_role_icon_admin.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_register.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_shift.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_shift.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_prescription.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_prescription.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_face_login.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_face_login.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.smarthospital.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_pharmacy_dashboard.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_pharmacy_dashboard.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_records.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_records.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_appointments.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_appointments.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_avatar_circle.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_avatar_circle.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_book_appointment.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_book_appointment.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_doctor_schedule.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_doctor_schedule.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_patient_profile.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_patient_profile.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_patient.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_patient.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_person.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/menu_menu_pharmacy_drawer.xml.flat",
+        "source": "com.smarthospital.app-main-61:/menu/menu_pharmacy_drawer.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_login.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_shift_manage.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_shift_manage.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_approve_transfer.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_approve_transfer.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_inventory.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_inventory.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_face_register.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_face_register.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_admin_dashboard.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_appointments.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_appointments.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_splash.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_hospital_logo.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_hospital_logo.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_face_guide_oval.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/face_guide_oval.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_nav_header_patient.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/nav_header_patient.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_assign_shift.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_assign_shift.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_staff.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_staff.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_prescription_row.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_prescription_row.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_patient_dashboard.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_patient_dashboard.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_doctor_profile.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_doctor_profile.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_phone.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_manage_inventory.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_manage_inventory.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/menu_menu_admin_drawer.xml.flat",
+        "source": "com.smarthospital.app-main-61:/menu/menu_admin_drawer.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_login_header.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_login_header.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_doctor_selection.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_doctor_selection.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_emergency.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_emergency.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_appointment.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_appointment.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_chevron_down.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_chevron_down.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_dialog_assign_shift.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/dialog_assign_shift.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_face.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_face.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_patient_profile_setup.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_patient_profile_setup.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_order_history.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_order_history.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_role_selection.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_role_selection.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_shift_icon_active.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_shift_icon_active.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_manage_staff.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_manage_staff.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_admin.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_admin.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_emergency_sos.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_emergency_sos.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_bg_role_icon_patient.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/bg_role_icon_patient.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_leave.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_leave.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_activity_doctor_dashboard.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/activity_doctor_dashboard.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_splash_background.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/splash_background.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/drawable_ic_pharmacy.xml.flat",
+        "source": "com.smarthospital.app-main-61:/drawable/ic_pharmacy.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_item_leave_request.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/item_leave_request.xml"
+    },
+    {
+        "merged": "com.smarthospital.app-debug-59:/layout_bottom_sheet_appointments.xml.flat",
+        "source": "com.smarthospital.app-main-61:/layout/bottom_sheet_appointments.xml"
+    }
+]
